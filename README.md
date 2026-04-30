@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hola, soy Miguel Ahijón
 
-<!--
-**MiguelAhijon/MiguelAhijon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Ingeniería Informática en la UCLM  
+🤖 Interesado en Inteligencia Artificial, Data y Sistemas  
+📊 Enfocado en análisis de datos y consultoría tecnológica  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Proyectos destacados
+
+🔹 Sistema distribuido tipo Spotify  
+🔹 Sistema de gestión tipo Airbnb  
+🔹 Aplicaciones cliente-servidor en Python  
+
+---
+
+## 🛠️ Tecnologías
+
+Python · SQL · MongoDB · Linux · Docker · Git/GitHub  
+
+---
+
+## 📫 Contacto
+
+🔗 LinkedIn: https://www.linkedin.com/in/miguel-ahijon

@@ -19,7 +19,7 @@ Computer Engineering Student | AI, Data & Systems
 
 ## 👨‍💻 Sobre mí
 
-Estudiante de tercer curso de Ingeniería Informática en la Universidad de Castilla-La Mancha (UCLM), con experiencia práctica en desarrollo de software, sistemas distribuidos y despliegue de aplicaciones.
+Estudiante de cuarto curso de Ingeniería Informática en la Universidad de Castilla-La Mancha (UCLM), con experiencia práctica en desarrollo de software, sistemas distribuidos y despliegue de aplicaciones.
 
 Me interesa especialmente la aplicación de la tecnología para resolver problemas reales, optimizar procesos y generar valor a través de los datos.
 
